@@ -1,0 +1,24 @@
+Chikungunya in Brazil: in which week did each case begin?
+=========================================================
+
+Source:   Tabosa T. Arbovirus clinical data, Brazil, 2013-2020. Mendeley
+          Data, version 4, issued 7 February 2022.
+          doi:10.17632/2d3kr8zynf.4
+          https://data.mendeley.com/datasets/2d3kr8zynf/4
+          From SINAN (Sistema de Informação de Agravos de Notificação),
+          Brazil's notifiable disease information system.
+          Retrieved 2026-12-25 as the dataset's archive, 2d3kr8zynf-4.zip
+          (669,617,186 bytes, sha256
+          2a289f2d348c797074bfb397a855df0dacd4ee1d1021e2c6f8e9eb52cc8b8bd3).
+
+Terms:    The data are licensed under the Creative Commons Attribution 4.0
+          International licence (CC BY 4.0),
+          https://creativecommons.org/licenses/by/4.0/
+          It covers data/chikungunya.csv and source/attributes.csv. The
+          LICENSE file (CC0) covers this repository's own files -- the
+          manual and the documentation -- and NOT the data.
+
+Changed:  Nothing. data/chikungunya.csv and source/attributes.csv are the
+          archive's 2d3kr8zynf-4/chikungunya.csv and
+          2d3kr8zynf-4/attributes.csv, byte for byte. The archive's other
+          two files, dengue.csv and "data set.csv", are not included.

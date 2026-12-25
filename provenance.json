@@ -1,0 +1,39 @@
+{
+  "schema": "fieldwork/example-provenance/1",
+  "retrieved": "2026-12-25",
+  "title": "Chikungunya in Brazil: in which week did each case begin?",
+  "source": {
+    "dataset": "Arbovirus clinical data, Brazil, 2013–2020",
+    "contributor": "Tabosa, Thomás",
+    "version": 4,
+    "published": "2022-02-07",
+    "doi": "10.17632/2d3kr8zynf.4",
+    "page": "https://data.mendeley.com/datasets/2d3kr8zynf/4",
+    "origin": "SINAN, Brazil's notifiable disease information system; the dataset describes chikungunya.csv as SINAN's data without any pre-processing",
+    "archive": "2d3kr8zynf-4.zip",
+    "archiveBytes": 669617186,
+    "archiveSha256": "2a289f2d348c797074bfb397a855df0dacd4ee1d1021e2c6f8e9eb52cc8b8bd3",
+    "retrievedHow": "Downloaded by hand in a browser: the file links answer automated clients with a challenge page"
+  },
+  "licence": "CC-BY-4.0, as the dataset is published. LICENSE (CC0) covers this repository's own files, not the data.",
+  "files": {
+    "data/chikungunya.csv": {
+      "from": "2d3kr8zynf-4/chikungunya.csv in the archive, byte for byte",
+      "bytes": 6132054,
+      "sha256": "df1b5bf740037f7276a1bcc3646c3103b0ee0b2bffc2178afe91cd60dc8484e9",
+      "rows": 18795,
+      "columns": 121
+    },
+    "source/attributes.csv": {
+      "from": "2d3kr8zynf-4/attributes.csv in the archive, byte for byte",
+      "bytes": 3856,
+      "sha256": "13777831b1bd7513e373125a2c8c2bf53151a3024fd232268b5e1faba247033b"
+    }
+  },
+  "dates": "DT_SIN_PRI and DT_NOTIFIC are written 2016-02-09 in 16,447 rows and 09/02/2016 in 2,348; attributes.csv states both as dd/mm/yyyy. Read so, every date gives SINAN's own week (SEM_PRI, SEM_NOT) in weeks starting Sunday, checked with Python's datetime.",
+  "limits": [
+    "Most notifications are from Pernambuco (16,441, state code 26) and Amazonas (2,297, code 13); the file is not a national count.",
+    "One onset is dated 1983-03-14 and was notified in 2018; SINAN gives it week 198311, and the example keeps it.",
+    "DT_INVEST has 646 dates with a two-digit year (9/99/99 in shape); the workflow does not read that column."
+  ]
+}
