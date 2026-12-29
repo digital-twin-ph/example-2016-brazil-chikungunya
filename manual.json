@@ -15,7 +15,7 @@
         {"add": "table_input", "as": "notifications"},
         {"select": "notifications"},
         {"click": "#configure-step", "label": "Configure…", "opens": "Tabular data"},
-        {"file": "table-file", "label": "CSV, Excel, Stata, Parquet or PSMSL file (up to 40 MB, 250,000 rows)", "path": "data/chikungunya.csv", "dialog": "Tabular data"},
+        {"file": "table-file", "label": "CSV, Excel, Stata, Parquet or PSMSL file", "path": "data/chikungunya.csv", "dialog": "Tabular data"},
         {"choose": "table-shape", "label": "Shape of the file", "value": "wide", "shown": "Wide · one row per subject, a column per variable", "dialog": "Tabular data"},
         {"note": "Of the 121 columns, keep the notification, its two dates, SINAN’s week of onset, where it was notified and how it was classified, as keys."},
         {"click": "#table-keys-choose", "label": "Include these columns…", "opens": "Key columns", "dialog": "Tabular data"},
