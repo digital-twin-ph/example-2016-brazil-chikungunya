@@ -8,6 +8,7 @@
       "steps": [
         {"click": "#new-project", "label": "New project", "opens": "New project"},
         {"fill": "project-name-input", "label": "Name", "value": "Chikungunya in Brazil", "dialog": "New project"},
+        {"click": "label:has(input[name=\"project-target-new\"][value=\"surveillance-mmwr\"])", "label": "Surveillance summary", "dialog": "New project"},
         {"click": "#project-create", "label": "Create project", "dialog": "New project"},
         {"fill": "workflow-name-edit", "view": "project", "label": "This workflow’s name — the question it answers", "value": "In which week did each case begin, by SINAN’s own count?"},
         {"note": "18,795 chikungunya notifications from SINAN, Brazil’s notifiable disease system, as it exported them, one row each, most from Pernambuco and Amazonas, 2015 to 2020. Each has the date its symptoms began and SINAN’s own epidemiological week for that date."},
